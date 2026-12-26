@@ -1,7 +1,6 @@
 import java.util.*;
 class Selection_Sort{
     public  int[] SelectionSort(int[] nums){
-        int temp=0;
         for(int i=0;i<nums.length;i++){
             int minIndex=i;
             for(int j=i+1;j<nums.length;j++){
@@ -10,7 +9,7 @@ class Selection_Sort{
                 }
             }
             if(minIndex!=i){
-                temp=nums[i];
+               int temp=nums[i];
                 nums[i]=nums[minIndex];
                 nums[minIndex]=temp;
             }
